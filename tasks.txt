@@ -1,0 +1,9 @@
+
+Week 2 Tasks
+---------------------
+
+1. Integrate DB
+2. Integrate bcryptjs for password encryption
+3. JWT token creation and validation
+4. Create a protected route using guards
+
